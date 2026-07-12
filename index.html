@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zawad Ahmad | AI & Data Science Portfolio</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Portfolio of Zawad Ahmad, a BS Artificial Intelligence student in his final semester. Showcasing machine learning, deep learning, computer vision, Power BI, and Tableau dashboard projects.">
+    <meta name="keywords" content="Zawad Ahmad, Artificial Intelligence, Machine Learning, Deep Learning, Power BI, Tableau, Computer Vision, YOLOv8, MediaPipe, Portfolio">
+    <meta name="author" content="Zawad Ahmad">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar-top" id="scroll-progress"></div>
+
+    <!-- AI Particles Background -->
+    <canvas id="particle-canvas" class="particle-canvas"></canvas>
+
+    <!-- Ambient Glowing Backgrounds -->
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+    <div class="bg-glow-3"></div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                ZAWAD AHMAD<span class="logo-dot"></span>
+            </a>
+            
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <span class="hero-welcome">Welcome to my space</span>
+                <h1 class="hero-title">Hi, I'm <span>Zawad Ahmad</span></h1>
+                <div class="hero-subtitle">
+                    <span id="typewriter-text"></span><span class="typewriter-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    I am a senior <strong>Artificial Intelligence Student</strong> in my final semester, passionate about bridging the gap between raw data and intelligent algorithms. Specializing in <strong>Computer Vision</strong>, <strong>Deep Learning</strong>, and high-impact <strong>Data Analytics</strong>.
+                </p>
+                <div class="hero-socials" style="display: flex; gap: 1.5rem; margin-bottom: 2rem;">
+                    <a href="https://github.com/Zawad-Ahmad" target="_blank" style="font-size: 1.5rem; color: var(--text-secondary); transition: var(--transition-fast);" onmouseover="this.style.color='var(--accent-cyan)';" onmouseout="this.style.color='var(--text-secondary)';" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" style="font-size: 1.5rem; color: var(--text-secondary); transition: var(--transition-fast);" onmouseover="this.style.color='var(--accent-blue)';" onmouseout="this.style.color='var(--text-secondary)';" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:zawadahmad2004@gmail.com" style="font-size: 1.5rem; color: var(--text-secondary); transition: var(--transition-fast);" onmouseover="this.style.color='var(--accent-purple)';" onmouseout="this.style.color='var(--text-secondary)';" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper reveal">
+                <div class="profile-orb"></div>
+                <div class="profile-glow-ring"></div>
+                <div class="profile-img-container">
+                    <span class="corner-tr"></span>
+                    <span class="corner-bl"></span>
+                    <!-- User's pasted image -->
+                    <img src="zawad.image.jpeg" alt="Zawad Ahmad">
+                </div>
+                
+                <!-- Floating Glass Badges -->
+                <div class="floating-badge badge-1">
+                    <div class="badge-icon" style="color: var(--accent-cyan);"><i class="fas fa-brain"></i></div>
+                    <div class="badge-text">
+                        Deep Learning
+                        <span>YOLOv8 & LSTM</span>
+                    </div>
+                </div>
+                
+                <div class="floating-badge badge-2">
+                    <div class="badge-icon" style="color: var(--accent-blue);"><i class="fas fa-chart-bar"></i></div>
+                    <div class="badge-text">
+                        Data Analytics
+                        <span>Power BI & Tableau</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title reveal">About <span>Me</span></h2>
+            
+            <div class="about-grid">
+                <div class="about-card reveal">
+                    <h3>Education</h3>
+                    <div class="about-edu-item">
+                        <div class="edu-year">2022 - 2026 (Final Semester)</div>
+                        <div class="edu-degree">Bachelor of Science in Artificial Intelligence</div>
+                        <div class="edu-school">Major in Machine Learning & Computer Vision</div>
+                    </div>
+                    
+                    <h3>Focus Areas</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">
+                        Deep Neural Networks, Sports Analytics (Computer Vision-based player & ball tracking), Healthcare Diagnostic ML models, and Business Dashboard Automation.
+                    </p>
+                </div>
+                
+                <div class="about-details reveal">
+                    <p>
+                        As an AI student approaching graduation, I have focused my academic and project career on designing intelligent solutions that solve real-world problems. Whether it's training custom neural network pipelines to evaluate athlete postures, tracking objects with high velocity, or refining machine learning algorithms to diagnose brain diseases, I thrive on algorithmic refinement.
+                    </p>
+                    <p>
+                        Beyond AI models, I believe that data is only as valuable as the decisions it enables. That is why I have developed professional expertise in building visual intelligence dashboards using **Power BI** and **Tableau**, translating complex operational datasets into clear, actionable executive insights.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">8+</span>
+                            <span class="stat-label">AI Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">95%</span>
+                            <span class="stat-label">Model Accuracy</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">12+</span>
+                            <span class="stat-label">BI Dashboards</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Technical <span>Expertise</span></h2>
+            
+            <div class="skills-grid">
+                <!-- Category 1: AI & ML -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-title">
+                        <div class="skill-category-icon"><i class="fas fa-robot"></i></div>
+                        <h3>AI & Deep Learning</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python & Core ML</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Computer Vision (YOLOv8)</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MediaPipe & LSTM</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 2: Data Visualization -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-title">
+                        <div class="skill-category-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Data Visualization</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Power BI (DAX / Modeling)</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Tableau Prep & Dashboards</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL Database Queries</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 3: Development & NLP -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-title">
+                        <div class="skill-category-icon"><i class="fas fa-code"></i></div>
+                        <h3>Development & NLP</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Natural Language Processing</span>
+                                <span class="skill-percentage">82%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="82%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Hostel Hub Agent (Algorithms)</span>
+                                <span class="skill-percentage">78%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="78%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Frontend (HTML / CSS / JS)</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+            
+            <!-- Filter buttons -->
+            <div class="projects-filter reveal">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ai-ml">AI & Machine Learning</button>
+                <button class="filter-btn" data-filter="data-analytics">Data Analytics (BI & Tableau)</button>
+            </div>
+            
+            <!-- Grid list of projects -->
+            <div class="projects-grid">
+                
+                <!-- Project 1: Cricket Generative AI -->
+                <div class="project-card reveal" data-category="ai-ml" data-id="cricket-ai">
+                    <div class="project-card-image">
+                        <img src="cricket_ai.png" alt="GenAI Cricket Assistant" class="project-card-img-asset">
+                        <div class="project-card-overlay"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-tags">
+                            <span class="project-tag">YOLOv8</span>
+                            <span class="project-tag">MediaPipe</span>
+                            <span class="project-tag">LSTM</span>
+                        </div>
+                        <h3 class="project-card-title">GenAI Cricket: LBW & Pose</h3>
+                        <p class="project-card-desc">
+                            A computer vision suite using YOLOv8 to track cricket ball trajectory and MediaPipe + LSTM to predict LBW decisions by analysis of batsman postures, bats, and pads.
+                        </p>
+                        <div class="project-card-link">
+                            Learn More <span>&rarr;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Brain Disease Classification -->
+                <div class="project-card reveal" data-category="ai-ml" data-id="brain-disease">
+                    <div class="project-card-image">
+                        <img src="brain_disease.png" alt="Brain Disease ML Classifier" class="project-card-img-asset">
+                        <div class="project-card-overlay"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-tags">
+                            <span class="project-tag">Machine Learning</span>
+                            <span class="project-tag">Healthcare</span>
+                            <span class="project-tag">Scikit-Learn</span>
+                        </div>
+                        <h3 class="project-card-title">Brain Disease ML Classifier</h3>
+                        <p class="project-card-desc">
+                            Supervised and unsupervised learning models designed to diagnose brain diseases, achieving highly optimized accuracies via strategic feature selection and custom hyperparameters.
+                        </p>
+                        <div class="project-card-link">
+                            Learn More <span>&rarr;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Power BI E-Commerce Dashboard -->
+                <div class="project-card reveal" data-category="data-analytics" data-id="power-bi-ecommerce">
+                    <div class="project-card-image">
+                        <img src="ecommerce_dashboard.png" alt="E-Commerce BI Dashboard" class="project-card-img-asset">
+                        <div class="project-card-overlay"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-tags">
+                            <span class="project-tag">Power BI</span>
+                            <span class="project-tag">DAX</span>
+                            <span class="project-tag">E-Commerce</span>
+                        </div>
+                        <h3 class="project-card-title">E-Commerce BI Dashboard</h3>
+                        <p class="project-card-desc">
+                            Dynamic Power BI data reports modeling sales cycles, product popularity, user retention rates, and revenue KPIs with integrated interactive cross-filtering.
+                        </p>
+                        <div class="project-card-link">
+                            Learn More <span>&rarr;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Hotel Hub AI Agent -->
+                <div class="project-card reveal" data-category="ai-ml" data-id="hotel-hub">
+                    <div class="project-card-image">
+                        <img src="hotel_hub.png" alt="Hotel Hub AI Finder" class="project-card-img-asset">
+                        <div class="project-card-overlay"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-tags">
+                            <span class="project-tag">AI Agent</span>
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Hostel Finder</span>
+                        </div>
+                        <h3 class="project-card-title">Hotel Hub AI Finder</h3>
+                        <p class="project-card-desc">
+                            A spatial recommendation agent designed to match users to nearby hostels and hotels, parsing reviews and proximity metrics with real-time feedback loop.
+                        </p>
+                        <div class="project-card-link">
+                            Learn More <span>&rarr;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Tableau Dashboard Analytics -->
+                <div class="project-card reveal" data-category="data-analytics" data-id="tableau-dashboards">
+                    <div class="project-card-image">
+                        <img src="tableau_dashboard.png" alt="Tableau Insight Boards" class="project-card-img-asset">
+                        <div class="project-card-overlay"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-tags">
+                            <span class="project-tag">Tableau</span>
+                            <span class="project-tag">Data Visuals</span>
+                            <span class="project-tag">BI</span>
+                        </div>
+                        <h3 class="project-card-title">Tableau Insight Boards</h3>
+                        <p class="project-card-desc">
+                            A curated suite of Tableau dashboards detailing regional sales performance, marketing funnels, and complex multi-variable trend charts.
+                        </p>
+                        <div class="project-card-link">
+                            Learn More <span>&rarr;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Naive Bayes NLP sentence predictor -->
+                <div class="project-card reveal" data-category="ai-ml" data-id="sentence-predictor">
+                    <div class="project-card-image">
+                        <img src="sentence_predictor.png" alt="Sentence Predictor" class="project-card-img-asset">
+                        <div class="project-card-overlay"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-tags">
+                            <span class="project-tag">Naive Bayes</span>
+                            <span class="project-tag">NLP</span>
+                            <span class="project-tag">Deep Learning</span>
+                        </div>
+                        <h3 class="project-card-title">Naive Bayes Sentence Predictor</h3>
+                        <p class="project-card-desc">
+                            An NLP algorithm implementing Bayesian classification framework alongside Deep Learning concepts to forecast sentence completion and sentiment.
+                        </p>
+                        <div class="project-card-link">
+                            Learn More <span>&rarr;</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Project Details -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="modal-close" aria-label="Close Modal">&times;</button>
+            <div class="modal-image">
+                <img id="modal-img" src="" alt="Project Preview" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0; z-index: 1;">
+                <div class="modal-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, var(--bg-secondary), rgba(15, 19, 30, 0.2)); z-index: 2; pointer-events: none;"></div>
+            </div>
+            
+            <div class="modal-body">
+                <div class="modal-tags" id="modal-tags">
+                    <!-- Loaded dynamically -->
+                </div>
+                <h3 class="modal-title" id="modal-title">Project Title</h3>
+                
+                <p class="modal-description" id="modal-description">
+                    Full project description goes here...
+                </p>
+                
+                <div class="modal-specs-grid">
+                    <div class="spec-box">
+                        <div class="spec-title">Algorithms & Models</div>
+                        <div class="spec-value" id="modal-algorithms">YOLOv8, MediaPipe Pose</div>
+                    </div>
+                    <div class="spec-box">
+                        <div class="spec-title">Programming Language</div>
+                        <div class="spec-value" id="modal-language">Python</div>
+                    </div>
+                </div>
+                
+                <h4 class="modal-section-title">Key Highlights & Features</h4>
+                <ul class="modal-bullet-list" id="modal-highlights">
+                    <!-- Highlights loaded dynamically -->
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" style="background: rgba(15, 19, 30, 0.2); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+        <div class="container">
+            <h2 class="section-title reveal">Project <span>Endorsements</span></h2>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Zawad's work on YOLOv8 and MediaPipe batsman pose estimation for the cricket LBW tracking application was exceptional. He demonstrated superb problem-solving in handling custom image datasets."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-shield" style="color: var(--accent-cyan);"></i></div>
+                        <div class="author-info">
+                            <h4>Dr. Arsalan Shah</h4>
+                            <span>Senior AI Advisor / Research Head</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The E-Commerce and Executive dashboards Zawad engineered using Power BI and Tableau completely optimized our pipeline reporting. The DAX measures and clean dark-mode visuals are outstanding."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-chart-line" style="color: var(--accent-blue);"></i></div>
+                        <div class="author-info">
+                            <h4>Kamran Niaz</h4>
+                            <span>Business Intelligence Lead</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "He successfully built the Hotel Hub Agent algorithm with spatial proximity search, ensuring fast search queries and robust sentiment models on user text reviews. Highly professional execution."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-code-branch" style="color: var(--accent-purple);"></i></div>
+                        <div class="author-info">
+                            <h4>S. Jamil Ahmad</h4>
+                            <span>Full-Stack Software Lead</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <span class="contact-subtitle">Get In Touch</span>
+                    <h2 class="contact-title">Let's Connect on <span>AI Solutions</span></h2>
+                    <p class="contact-desc">
+                        Whether you are looking to build customized Computer Vision applications, automate complex business logic into dashboards, or looking to collaborate on research, reach out!
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <!-- Email -->
+                        <div class="contact-method-card">
+                            <div class="contact-method-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-method-details">
+                                <h4>Email</h4>
+                                <p><a href="mailto:zawadahmad2004@gmail.com" style="color: var(--accent-cyan); font-weight: 600;">zawadahmad2004@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <!-- Phone -->
+                        <div class="contact-method-card">
+                            <div class="contact-method-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-method-details">
+                                <h4>Phone / Contact</h4>
+                                <p><a href="tel:03119104822" style="color: var(--accent-cyan); font-weight: 600;">0311-9104822</a></p>
+                            </div>
+                        </div>
+                        <!-- Location -->
+                        <div class="contact-method-card">
+                            <div class="contact-method-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-method-details">
+                                <h4>Location</h4>
+                                <p>Pakistan (Remote Open)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <form class="contact-form reveal" id="contact-form">
+                    <div class="form-status" id="form-status"></div>
+                    
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" class="form-input" placeholder="Hi Zawad, let's collaborate on..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-socials">
+                <a href="https://github.com/Zawad-Ahmad" target="_blank" class="social-icon" aria-label="Github"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="footer-copy">
+                &copy; 2026 Zawad Ahmad. Crafted with <span>&hearts;</span> and Python/Chrome.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
