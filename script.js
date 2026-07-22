@@ -228,16 +228,17 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "tableau_dashboard.png"
         },
         "sentence-predictor": {
-            title: "Naive Bayes Sentence Predictor",
-            desc: "An NLP sentence predictor combining Multinomial Naive Bayes probabilistic models with modern Deep Learning representations. Performs word sequence tokenization, vectorization, and predicts classification tags and text syntax completions.",
-            tags: ["Naive Bayes", "NLP", "Deep Learning", "Python"],
-            algorithms: "Multinomial Naive Bayes, TF-IDF Vectorizer, Word Embeddings",
-            language: "Python (NLTK, Scikit-Learn, TensorFlow)",
+            title: "Intelligent Career Advisor System",
+            desc: "An NLP-powered Streamlit web application that analyzes resumes using TF-IDF + Logistic Regression for job role prediction, ATS optimization, personalized career roadmapping, a rule-based AI chatbot, and a mock interview simulator.",
+            tags: ["NLP", "Logistic Regression", "TF-IDF", "Streamlit", "Python"],
+            algorithms: "TF-IDF Vectorizer, Logistic Regression, Cosine Similarity, Temperature Scaling",
+            language: "Python (NLTK, Scikit-Learn, Streamlit, TextBlob, fpdf, pdfplumber)",
             highlights: [
-                "Achieved high-speed word classifications through Multinomial Bayesian matrices.",
-                "Built text sanitization pipelines handling lemmatization, stop-words, and n-grams.",
-                "Evaluated text prediction layers using word embeddings to resolve polysemy.",
-                "Constructed local CLI script allowing interactive token sentence forecasting."
+                "Predicts job role across 24 categories using TF-IDF + Logistic Regression with temperature-scaled confidence scores.",
+                "ATS Optimizer computes cosine similarity between resume and job description to surface missing keywords.",
+                "Generates 3-phase personalized career roadmaps with Coursera & YouTube resource links per skill.",
+                "Rule-based Smart Career Coach chatbot personalizes responses using the predicted job role context.",
+                "Mock Interview Simulator scores answers via TextBlob sentiment, keyword presence, and response length."
             ],
             image: "sentence_predictor.png"
         }
